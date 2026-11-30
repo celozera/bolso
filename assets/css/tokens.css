@@ -1,0 +1,205 @@
+/* Bolso — tokens gerados das Variables do Figma (Primitivas → semânticas). Tema escuro: [data-theme="escuro"] */
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap");
+
+:root {
+  /* Primitivas */
+  --bs-marca-folha: #1f5c3b;
+  --bs-marca-folha-funda: #123d27;
+  --bs-marca-broto: #c6ef6a;
+  --bs-marca-goiaba: #c8344f;
+  --bs-marca-goiaba-clara: #f28398;
+  --bs-marca-mel: #f2b53a;
+  --bs-neutro-tinta: #15201a;
+  --bs-neutro-casca: #56655b;
+  --bs-neutro-pedra: #7a897e;
+  --bs-neutro-liquen: #a3b2a7;
+  --bs-neutro-nevoa: #d9e2da;
+  --bs-neutro-orvalho: #eef3ec;
+  --bs-neutro-branco: #ffffff;
+  --bs-noite-fundo: #0e1511;
+  --bs-noite-musgo: #18231c;
+  --bs-noite-limo: #283629;
+  --bs-transparencia-folha-10: rgba(31, 92, 59, 0.1);
+  --bs-transparencia-broto-16: rgba(198, 239, 106, 0.16);
+  --bs-transparencia-broto-40: rgba(198, 239, 106, 0.4);
+  --bs-transparencia-goiaba-12: rgba(200, 52, 79, 0.12);
+  --bs-transparencia-goiaba-24: rgba(228, 98, 122, 0.24);
+  --bs-transparencia-mel-20: rgba(242, 181, 58, 0.2);
+  --bs-transparencia-sombra-08: rgba(21, 32, 26, 0.08);
+  --bs-transparencia-sombra-16: rgba(21, 32, 26, 0.16);
+  --bs-transparencia-sombra-48: rgba(14, 21, 17, 0.48);
+  --bs-transparencia-sombra-64: rgba(0, 0, 0, 0.64);
+
+  /* Espaçamento (grade de 8; 4 é meio passo) */
+  --bs-spacing-0: 0px;
+  --bs-spacing-4: 4px;
+  --bs-spacing-8: 8px;
+  --bs-spacing-16: 16px;
+  --bs-spacing-24: 24px;
+  --bs-spacing-32: 32px;
+  --bs-spacing-40: 40px;
+  --bs-spacing-48: 48px;
+  --bs-spacing-64: 64px;
+
+  /* Raio (múltiplos de 4) */
+  --bs-radius-none: 0px;
+  --bs-radius-xs: 8px;
+  --bs-radius-sm: 12px;
+  --bs-radius-md: 16px;
+  --bs-radius-lg: 20px;
+  --bs-radius-xl: 24px;
+  --bs-radius-2xl: 32px;
+  --bs-radius-3xl: 40px;
+  --bs-radius-full: 999px;
+
+  /* Tipografia */
+  --bs-font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --bs-font-text: "Figtree", system-ui, sans-serif;
+
+}
+:root, [data-theme="claro"] {
+  /* Cor — Claro */
+  --bs-color-bg-app: var(--bs-neutro-orvalho);
+  --bs-color-bg-surface: var(--bs-neutro-branco);
+  --bs-color-bg-subtle: var(--bs-neutro-orvalho);
+  --bs-color-bg-neutral-pressed: var(--bs-neutro-nevoa);
+  --bs-color-bg-brand: var(--bs-marca-folha);
+  --bs-color-bg-brand-hover: var(--bs-marca-folha-funda);
+  --bs-color-bg-brand-pressed: var(--bs-marca-folha-funda);
+  --bs-color-bg-brand-subtle: var(--bs-transparencia-folha-10);
+  --bs-color-bg-brand-strong: var(--bs-marca-folha-funda);
+  --bs-color-bg-accent: var(--bs-marca-broto);
+  --bs-color-bg-accent-subtle: var(--bs-transparencia-broto-40);
+  --bs-color-bg-disabled: var(--bs-neutro-orvalho);
+  --bs-color-bg-overlay: var(--bs-transparencia-sombra-48);
+  --bs-color-bg-skeleton: var(--bs-neutro-nevoa);
+  --bs-color-text-primary: var(--bs-neutro-tinta);
+  --bs-color-text-secondary: var(--bs-neutro-casca);
+  --bs-color-text-tertiary: var(--bs-neutro-casca);
+  --bs-color-text-disabled: var(--bs-neutro-liquen);
+  --bs-color-text-inverse: var(--bs-neutro-branco);
+  --bs-color-text-on-brand: var(--bs-neutro-branco);
+  --bs-color-text-on-accent: var(--bs-neutro-tinta);
+  --bs-color-text-brand: var(--bs-marca-folha);
+  --bs-color-text-accent: var(--bs-marca-folha);
+  --bs-color-border-default: var(--bs-neutro-nevoa);
+  --bs-color-border-strong: var(--bs-neutro-pedra);
+  --bs-color-border-focus: var(--bs-marca-goiaba);
+  --bs-color-border-brand: var(--bs-marca-folha);
+  --bs-color-border-disabled: var(--bs-neutro-nevoa);
+  --bs-color-shadow-soft: var(--bs-transparencia-sombra-08);
+  --bs-color-shadow-strong: var(--bs-transparencia-sombra-16);
+  --bs-color-valor-entrada: var(--bs-marca-folha);
+  --bs-color-valor-saida: var(--bs-marca-goiaba);
+  --bs-color-valor-neutro: var(--bs-neutro-tinta);
+  --bs-color-valor-entrada-bg: var(--bs-transparencia-folha-10);
+  --bs-color-valor-saida-bg: var(--bs-transparencia-goiaba-12);
+  --bs-color-valor-oculto: var(--bs-neutro-nevoa);
+  --bs-color-status-success-bg: var(--bs-transparencia-folha-10);
+  --bs-color-status-success-border: var(--bs-marca-folha);
+  --bs-color-status-success-text: var(--bs-marca-folha);
+  --bs-color-status-success-solid: var(--bs-marca-folha);
+  --bs-color-status-warning-bg: var(--bs-transparencia-mel-20);
+  --bs-color-status-warning-border: var(--bs-marca-mel);
+  --bs-color-status-warning-text: var(--bs-neutro-tinta);
+  --bs-color-status-warning-solid: var(--bs-marca-mel);
+  --bs-color-status-error-bg: var(--bs-transparencia-goiaba-12);
+  --bs-color-status-error-border: var(--bs-marca-goiaba);
+  --bs-color-status-error-text: var(--bs-marca-goiaba);
+  --bs-color-status-error-solid: var(--bs-marca-goiaba);
+  --bs-color-status-info-bg: var(--bs-transparencia-folha-10);
+  --bs-color-status-info-border: var(--bs-marca-folha);
+  --bs-color-status-info-text: var(--bs-marca-folha);
+  --bs-color-status-info-solid: var(--bs-marca-folha);
+
+  /* Sombras (estilos Sombra/sm, md, lg) */
+  --bs-shadow-sm: 0 1px 3px 0 var(--bs-color-shadow-soft);
+  --bs-shadow-md: 0 6px 16px -4px var(--bs-color-shadow-soft);
+  --bs-shadow-lg: 0 16px 40px -8px var(--bs-color-shadow-strong);
+
+  /* Anel de foco: 2 px de folga + 2 px de cor (WCAG 2.4.7) */
+  --bs-focus-ring: 0 0 0 2px var(--bs-color-bg-app), 0 0 0 4px var(--bs-color-border-focus);
+
+  /* Movimento */
+  --bs-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --bs-dur-fast: 120ms;
+  --bs-dur: 220ms;
+}
+
+[data-theme="escuro"] {
+  --bs-color-bg-app: var(--bs-noite-fundo);
+  --bs-color-bg-surface: var(--bs-noite-musgo);
+  --bs-color-bg-subtle: var(--bs-noite-limo);
+  --bs-color-bg-neutral-pressed: var(--bs-noite-limo);
+  --bs-color-bg-brand: var(--bs-marca-broto);
+  --bs-color-bg-brand-hover: var(--bs-neutro-branco);
+  --bs-color-bg-brand-pressed: var(--bs-neutro-nevoa);
+  --bs-color-bg-brand-subtle: var(--bs-transparencia-broto-16);
+  --bs-color-bg-brand-strong: var(--bs-marca-broto);
+  --bs-color-bg-accent: var(--bs-marca-broto);
+  --bs-color-bg-accent-subtle: var(--bs-transparencia-broto-16);
+  --bs-color-bg-disabled: var(--bs-noite-limo);
+  --bs-color-bg-overlay: var(--bs-transparencia-sombra-64);
+  --bs-color-bg-skeleton: var(--bs-noite-limo);
+  --bs-color-text-primary: var(--bs-neutro-orvalho);
+  --bs-color-text-secondary: var(--bs-neutro-liquen);
+  --bs-color-text-tertiary: var(--bs-neutro-liquen);
+  --bs-color-text-disabled: var(--bs-neutro-casca);
+  --bs-color-text-inverse: var(--bs-neutro-tinta);
+  --bs-color-text-on-brand: var(--bs-neutro-tinta);
+  --bs-color-text-on-accent: var(--bs-neutro-tinta);
+  --bs-color-text-brand: var(--bs-marca-broto);
+  --bs-color-text-accent: var(--bs-marca-broto);
+  --bs-color-border-default: var(--bs-noite-limo);
+  --bs-color-border-strong: var(--bs-neutro-pedra);
+  --bs-color-border-focus: var(--bs-marca-broto);
+  --bs-color-border-brand: var(--bs-marca-broto);
+  --bs-color-border-disabled: var(--bs-noite-limo);
+  --bs-color-shadow-soft: var(--bs-transparencia-sombra-48);
+  --bs-color-shadow-strong: var(--bs-transparencia-sombra-64);
+  --bs-color-valor-entrada: var(--bs-marca-broto);
+  --bs-color-valor-saida: var(--bs-marca-goiaba-clara);
+  --bs-color-valor-neutro: var(--bs-neutro-orvalho);
+  --bs-color-valor-entrada-bg: var(--bs-transparencia-broto-16);
+  --bs-color-valor-saida-bg: var(--bs-transparencia-goiaba-24);
+  --bs-color-valor-oculto: var(--bs-noite-limo);
+  --bs-color-status-success-bg: var(--bs-transparencia-broto-16);
+  --bs-color-status-success-border: var(--bs-marca-broto);
+  --bs-color-status-success-text: var(--bs-marca-broto);
+  --bs-color-status-success-solid: var(--bs-marca-broto);
+  --bs-color-status-warning-bg: var(--bs-transparencia-mel-20);
+  --bs-color-status-warning-border: var(--bs-marca-mel);
+  --bs-color-status-warning-text: var(--bs-marca-mel);
+  --bs-color-status-warning-solid: var(--bs-marca-mel);
+  --bs-color-status-error-bg: var(--bs-transparencia-goiaba-24);
+  --bs-color-status-error-border: var(--bs-marca-goiaba-clara);
+  --bs-color-status-error-text: var(--bs-neutro-orvalho);
+  --bs-color-status-error-solid: var(--bs-marca-goiaba);
+  --bs-color-status-info-bg: var(--bs-transparencia-broto-16);
+  --bs-color-status-info-border: var(--bs-marca-broto);
+  --bs-color-status-info-text: var(--bs-marca-broto);
+  --bs-color-status-info-solid: var(--bs-marca-broto);
+}
+
+/* Estilos de texto (iguais aos Text Styles do Figma) */
+.t-display-saldo { font: 800 40px/48px var(--bs-font-display); letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.t-h1 { font: 800 28px/36px var(--bs-font-display); letter-spacing: -0.01em; }
+.t-h2 { font: 600 24px/32px var(--bs-font-display); letter-spacing: -0.01em; }
+.t-h3 { font: 600 18px/24px var(--bs-font-display); letter-spacing: -0.01em; }
+.t-corpo-l { font: 400 18px/28px var(--bs-font-text); }
+.t-corpo-m { font: 400 16px/24px var(--bs-font-text); }
+.t-corpo-m-forte { font: 600 16px/24px var(--bs-font-text); }
+.t-corpo-s { font: 400 14px/24px var(--bs-font-text); }
+.t-corpo-s-forte { font: 600 14px/24px var(--bs-font-text); }
+.t-rotulo-m { font: 600 16px/24px var(--bs-font-text); }
+.t-rotulo-s { font: 600 14px/20px var(--bs-font-text); }
+.t-rotulo-xs { font: 500 12px/20px var(--bs-font-text); }
+.t-legenda { font: 400 12px/20px var(--bs-font-text); }
+.t-sobretitulo { font: 700 12px/20px var(--bs-font-text); letter-spacing: 0.08em; text-transform: uppercase; }
+.t-numero-l { font: 800 28px/36px var(--bs-font-display); letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.t-numero-m { font: 600 18px/24px var(--bs-font-display); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.t-numero-s { font: 600 14px/20px var(--bs-font-display); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --bs-dur-fast: 0ms; --bs-dur: 0ms; }
+}

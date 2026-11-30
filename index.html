@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bolso · Estudo de caso</title>
+  <meta name="description" content="Bolso, banco digital fictício: marca, design system com tokens do Figma em código e protótipo navegável. Estudo de portfólio de UI/UX.">
+  <meta property="og:title" content="Bolso · Banco digital, do token à tela">
+  <meta property="og:description" content="Design system em código e protótipo navegável de um banco digital fictício.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/docs.css">
+  <style>
+    .caso { max-width: 1120px; margin: 0 auto; padding: 48px 32px 96px; display: grid; gap: 96px; }
+    .caso .abertura { grid-template-columns: 1.2fr 1fr; }
+    .ctas { position: relative; z-index: 1; display: flex; gap: 8px; flex-wrap: wrap; margin-top: 32px; }
+    .ctas .bs-btn--secundario { background: rgba(255,255,255,.12); color: var(--bs-color-text-inverse); }
+    [data-theme="escuro"] .ctas .bs-btn--secundario { background: rgba(0,0,0,.1); }
+    .ficha { position: relative; z-index: 1; display: grid; gap: 16px; }
+    .ficha div { display: grid; gap: 2px; }
+    .ficha span { font: 700 12px/20px var(--bs-font-text); letter-spacing: .08em; text-transform: uppercase; opacity: .7; }
+    .ficha b { font: 600 16px/24px var(--bs-font-text); }
+    .etapas { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; counter-reset: e; }
+    .etapa { padding: 24px; border-radius: 24px; background: var(--bs-color-bg-surface); display: grid; gap: 8px; align-content: start; counter-increment: e; }
+    .etapa::before { content: counter(e); display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--bs-color-bg-brand-subtle); color: var(--bs-color-text-brand); font: 800 18px/1 var(--bs-font-display); }
+    .etapa b { font: 600 18px/24px var(--bs-font-display); }
+    .etapa span { color: var(--bs-color-text-secondary); font: 400 14px/24px var(--bs-font-text); }
+    .destaques { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .destaque { display: grid; gap: 16px; padding: 32px; border-radius: 32px; background: var(--bs-color-bg-surface); text-decoration: none; color: inherit; transition: transform var(--bs-dur) var(--bs-ease), box-shadow var(--bs-dur) var(--bs-ease); }
+    .destaque:hover { transform: translateY(-4px); box-shadow: var(--bs-shadow-lg); }
+    .destaque:focus-visible { outline: none; box-shadow: var(--bs-focus-ring); }
+    .destaque h3 { font: 800 28px/36px var(--bs-font-display); letter-spacing: -0.03em; }
+    .destaque p { color: var(--bs-color-text-secondary); }
+    .destaque .vai { display: inline-flex; align-items: center; gap: 8px; color: var(--bs-color-text-brand); font: 600 16px/24px var(--bs-font-text); }
+    .vitrine { display: flex; gap: 16px; align-items: center; justify-content: center; min-height: 220px; border-radius: 24px; background: var(--bs-color-bg-app); padding: 24px; overflow: hidden; }
+    @media (max-width: 960px) { .caso { padding: 32px 16px 64px; } .caso .abertura, .destaques { grid-template-columns: 1fr; } .etapas { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <a class="bs-logo" href="index.html" aria-label="Bolso, início" data-logo>bolso</a>
+  <nav aria-label="Páginas">
+    <a href="index.html" aria-current="page">O projeto</a>
+    <a href="design-system.html">Design system</a>
+    <a href="prototipo.html">Protótipo</a>
+  </nav>
+  <div class="tema"><span id="tema-rotulo">Tema escuro</span><button class="bs-switch" role="switch" aria-checked="false" aria-labelledby="tema-rotulo" data-tema></button></div>
+</header>
+
+<main class="caso" id="conteudo">
+  <section class="abertura" aria-labelledby="t-caso">
+    <div>
+      <h1 id="t-caso">Bolso: um banco digital, do token à tela</h1>
+      <p>Marca, design system e app de um banco fictício para quem quer resolver a vida financeira sem letra miúda. O design foi feito no Figma com Variables e passado para código com os mesmos tokens.</p>
+      <div class="ctas"><a class="bs-btn bs-btn--destaque" href="prototipo.html">Abrir o protótipo</a><a class="bs-btn bs-btn--secundario" href="design-system.html">Ver o design system</a></div>
+    </div>
+    <div class="ficha">
+      <div><span>Papel</span><b>Marca, UI, design system e front-end</b></div>
+      <div><span>Ferramentas</span><b>Figma (Variables, componentes, auto layout) · HTML, CSS e JavaScript</b></div>
+      <div><span>Entregas</span><b>15 cores, 17 estilos de texto, 44 ícones, 18 componentes, 12 telas, protótipo em código</b></div>
+      <div><span>Tipo</span><b>Projeto conceitual de portfólio</b></div>
+    </div>
+  </section>
+
+  <section class="secao" aria-labelledby="t-desafio">
+    <header><h2 id="t-desafio">O desafio</h2><p>Bancos digitais se parecem: roxo ou laranja, muita informação na primeira tela e tarifas escondidas. O Bolso parte de outra pergunta: como seria um banco que mostra tudo de cara e cabe no bolso de quem tem pouco tempo?</p></header>
+    <div class="principios">
+      <div class="principio"><b>Saldo primeiro</b><span>A Home mostra o saldo, quatro atalhos e a fatura. Mais nada disputa a atenção.</span></div>
+      <div class="principio"><b>Tarifa antes de confirmar</b><span>Toda revisão de Pix mostra a tarifa, mesmo quando é zero, e avisa que não dá para desfazer.</span></div>
+      <div class="principio"><b>Privacidade com um toque</b><span>O olho esconde valores no app inteiro, não só no card de saldo.</span></div>
+    </div>
+  </section>
+
+  <section class="secao" aria-labelledby="t-processo">
+    <header><h2 id="t-processo">Como foi feito</h2></header>
+    <div class="etapas">
+      <div class="etapa"><b>Marca</b><span>Nome que diz o que é, símbolo de bolso com moeda e paleta de cinco cores com função.</span></div>
+      <div class="etapa"><b>Tokens</b><span>Variables no Figma em três camadas: primitiva, semântica e componente, com tema claro e escuro.</span></div>
+      <div class="etapa"><b>Componentes</b><span>18 componentes com todos os estados, de botão a teclado numérico.</span></div>
+      <div class="etapa"><b>Telas</b><span>12 telas do onboarding ao comprovante, com casos de erro, vazio e carregando.</span></div>
+      <div class="etapa"><b>Código</b><span>Tokens exportados para CSS e protótipo navegável em HTML, CSS e JavaScript.</span></div>
+    </div>
+  </section>
+
+  <section class="secao" aria-labelledby="t-ver">
+    <header><h2 id="t-ver">Veja funcionando</h2></header>
+    <div class="destaques">
+      <a class="destaque" href="prototipo.html">
+        <div class="vitrine" aria-hidden="true">
+          <div class="bs-saldo" style="width:100%;max-width:320px"><div class="bs-saldo__topo"><span class="bs-saldo__rotulo">Saldo disponível</span><i data-icon="olho"></i></div><span class="bs-saldo__valor">R$ 12.480,35</span><div class="bs-saldo__rodape"><span class="bs-saldo__rende">Rende 100% do CDI</span><span class="bs-saldo__link">Ver extrato <i data-icon="chevron-direita" data-size="16"></i></span></div></div>
+        </div>
+        <h3>Protótipo navegável</h3>
+        <p>Entre na conta, esconda o saldo, mande um Pix com o teclado numérico e veja o valor sair do saldo e aparecer no extrato. Bloqueie o cartão e troque o tema.</p>
+        <span class="vai">Abrir o protótipo <i data-icon="seta-direita"></i></span>
+      </a>
+      <a class="destaque" href="design-system.html">
+        <div class="vitrine" aria-hidden="true">
+          <span class="bs-btn">Continuar</span><span class="bs-btn bs-btn--destaque">Ativar</span><span class="bs-chip is-selecionado"><i data-icon="check" data-size="16"></i>Pix</span><span class="bs-badge bs-badge--aviso">Vence hoje</span>
+        </div>
+        <h3>Design system em código</h3>
+        <p>Cores, tipografia, espaço, ícones e cada componente com seus estados: passar o mouse, pressionar, foco, desabilitado e carregando.</p>
+        <span class="vai">Ver o design system <i data-icon="seta-direita"></i></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="secao" aria-labelledby="t-a11y">
+    <header><h2 id="t-a11y">Acessibilidade e consistência</h2><p>As mesmas regras valem no Figma e no código.</p></header>
+    <div class="regras">
+      <div class="regra"><i data-icon="olho" data-size="32"></i><div><b>Contraste WCAG 2.2 AA</b><span>Texto com 4,5:1 ou mais. Bordas de campo e foco com 3:1.</span></div></div>
+      <div class="regra"><i data-icon="celular" data-size="32"></i><div><b>Toque e teclado</b><span>Alvos de 44 a 56 px, foco visível, Esc para voltar e teclado físico no Pix.</span></div></div>
+      <div class="regra"><i data-icon="filtro" data-size="32"></i><div><b>Grade de 8</b><span>Espaço em múltiplos de 8, raio em múltiplos de 4 e escala de texto fechada.</span></div></div>
+      <div class="regra"><i data-icon="grafico" data-size="32"></i><div><b>Movimento opcional</b><span>Animações curtas que param com "reduzir movimento" ligado.</span></div></div>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <span>Bolso é um banco fictício, criado para estudo de portfólio. Nomes, valores e pessoas são inventados.</span>
+  <span>Design e código: seu nome aqui</span>
+</footer>
+
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/comum.js"></script>
+<script>Bolso.iniciarLogo(); Bolso.iniciarTema(); BolsoIcons.hydrate();</script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bolso · Protótipo navegável</title>
+  <meta name="description" content="Protótipo navegável do Bolso: abrir conta, entrar, ver saldo, mandar um Pix do começo ao fim, filtrar o extrato, bloquear o cartão e trocar o tema.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/proto.css">
+</head>
+<body>
+<a class="pular" href="#aparelho">Pular para o protótipo</a>
+<div class="palco-proto">
+  <section class="lado lado--esq" aria-labelledby="t-proto">
+    <a class="bs-logo" href="index.html" aria-label="Bolso, voltar ao projeto" data-logo>bolso</a>
+    <h1 id="t-proto">Protótipo navegável</h1>
+    <p>Tudo funciona de verdade: o olho esconde o saldo, o teclado digita o valor, o Pix sai da conta e aparece no extrato. Comece pela abertura de conta ou pule para qualquer tela no roteiro.</p>
+    <p><a href="design-system.html">Ver o design system</a> · <a href="index.html">Sobre o projeto</a></p>
+  </section>
+
+  <div class="moldura">
+    <div class="aparelho" id="aparelho" role="region" aria-label="Celular com o app Bolso">
+      <div id="telas"></div>
+      <div class="bs-toast-area" id="toasts-app" aria-live="polite"></div>
+    </div>
+  </div>
+
+  <aside class="lado lado--dir" aria-label="Roteiro e controles">
+    <ol class="roteiro" id="roteiro"></ol>
+    <div class="controles">
+      <div class="controle"><span id="tema-rotulo">Tema escuro</span><button class="bs-switch" role="switch" aria-checked="false" aria-labelledby="tema-rotulo" data-tema></button></div>
+      <button class="bs-btn bs-btn--secundario" id="recomecar" type="button">Recomeçar do zero</button>
+      <p class="dica">No Pix, digite o valor também pelo teclado do computador. <kbd>Esc</kbd> volta uma tela.</p>
+    </div>
+  </aside>
+</div>
+
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/comum.js"></script>
+<script src="assets/js/proto.js"></script>
+</body>
+</html>

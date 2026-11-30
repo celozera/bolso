@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bolso · Design system</title>
+  <meta name="description" content="Design system do Bolso, banco digital fictício: tokens, tipografia, ícones e 18 componentes com todos os estados, em claro e escuro.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/docs.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo">
+  <a class="bs-logo" href="index.html" aria-label="Bolso, início" data-logo>bolso</a>
+  <nav aria-label="Páginas">
+    <a href="index.html">O projeto</a>
+    <a href="design-system.html" aria-current="page">Design system</a>
+    <a href="prototipo.html">Protótipo</a>
+  </nav>
+  <div class="tema">
+    <span id="tema-rotulo">Tema escuro</span>
+    <button class="bs-switch" role="switch" aria-checked="false" aria-labelledby="tema-rotulo" data-tema></button>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="indice" aria-label="Seções">
+    <p>Fundamentos</p>
+    <a href="#inicio">Visão geral</a>
+    <a href="#cores">Cor</a>
+    <a href="#tipografia">Tipografia</a>
+    <a href="#espaco">Espaço, raio e sombra</a>
+    <a href="#icones">Ícones</a>
+    <p>Componentes</p>
+    <a href="#botao">Botão</a>
+    <a href="#campo">Campo</a>
+    <a href="#selo">Selo e valor</a>
+    <a href="#aviso">Aviso e toast</a>
+    <a href="#chip">Chip e switch</a>
+    <a href="#atalho">Atalho</a>
+    <a href="#listas">Itens de lista</a>
+    <a href="#saldo">Card de saldo</a>
+    <a href="#cartao">Cartão</a>
+    <a href="#navegacao">Navegação</a>
+    <a href="#teclado">Teclado numérico</a>
+    <p>Padrões</p>
+    <a href="#acessibilidade">Acessibilidade</a>
+    <a href="#tokens">Tokens</a>
+  </nav>
+
+  <main id="conteudo">
+    <!-- Visão geral -->
+    <section class="secao" id="inicio" aria-labelledby="t-inicio">
+      <div class="abertura">
+        <div>
+          <h1 id="t-inicio">O banco que cabe no bolso</h1>
+          <p>Design system do Bolso, um banco digital fictício. Cada peça aqui é código de verdade, ligada aos mesmos tokens do Figma. Passe o mouse, clique, use o teclado e troque o tema no alto da página.</p>
+        </div>
+        <div class="numeros">
+          <div><b>15</b><span>cores primitivas</span></div>
+          <div><b>17</b><span>estilos de texto</span></div>
+          <div><b>44</b><span>ícones</span></div>
+          <div><b>18</b><span>componentes</span></div>
+        </div>
+      </div>
+      <div class="principios">
+        <div class="principio"><b>O dinheiro aparece primeiro</b><span>Valores em Bricolage Grotesque com algarismos tabulares. O resto da tela fica em silêncio.</span></div>
+        <div class="principio"><b>Nada de letra miúda</b><span>Texto mínimo de 12 px, contraste de 4,5:1 e frases curtas, escritas como quem explica para um vizinho.</span></div>
+        <div class="principio"><b>Toque sem erro</b><span>Alvos de 44 a 56 px, estados claros para cada toque e foco visível para quem usa teclado.</span></div>
+      </div>
+    </section>
+
+    <!-- Cor -->
+    <section class="secao" id="cores" aria-labelledby="t-cores">
+      <header><h2 id="t-cores">Cor</h2><p>Cinco cores com função. Folha marca o que é seu, goiaba o que sai, broto chama a atenção e mel pede calma. Os neutros puxam para o verde.</p></header>
+      <div class="frutas" id="frutas"></div>
+      <div class="grade">
+        <span class="rotulo">Proporção numa tela típica</span>
+        <div class="proporcao" role="img" aria-label="60% fundo claro, 20% folha, 10% tinta, 5% broto, 3% goiaba, 2% mel">
+          <i style="flex:60;background:var(--bs-neutro-orvalho)"></i><i style="flex:20;background:var(--bs-marca-folha)"></i><i style="flex:10;background:var(--bs-neutro-tinta)"></i><i style="flex:5;background:var(--bs-marca-broto)"></i><i style="flex:3;background:var(--bs-marca-goiaba)"></i><i style="flex:2;background:var(--bs-marca-mel)"></i>
+        </div>
+      </div>
+      <div class="palco">
+        <h3>Cores semânticas</h3>
+        <p class="legenda">A tela nunca usa uma primitiva direto. Ela usa o papel da cor, que muda sozinho com o tema.</p>
+        <div style="overflow-x:auto"><table class="tabela" id="tabela-cores"></table></div>
+      </div>
+    </section>
+
+    <!-- Tipografia -->
+    <section class="secao" id="tipografia" aria-labelledby="t-tipo">
+      <header><h2 id="t-tipo">Tipografia</h2><p>Bricolage Grotesque para números e títulos. Figtree no texto corrido. Tamanhos fechados em 12, 14, 16, 18, 24, 28 e 40, com entrelinha sempre múltipla de 4.</p></header>
+      <div class="palco" id="tipos"></div>
+    </section>
+
+    <!-- Espaço -->
+    <section class="secao" id="espaco" aria-labelledby="t-espaco">
+      <header><h2 id="t-espaco">Espaço, raio e sombra</h2><p>Todo espaço é múltiplo de 8. O 4 só aparece entre ícone e texto. Nada tem canto vivo: botão é pílula, cartão tem 24.</p></header>
+      <div class="grade grade-2">
+        <div class="palco"><h3>Espaço</h3><div class="regua" id="regua"></div></div>
+        <div class="palco"><h3>Raio</h3><div class="raios" id="raios"></div></div>
+      </div>
+      <div class="palco palco--app"><h3>Sombra</h3><div class="sombras"><div style="box-shadow:var(--bs-shadow-sm)">Sombra/sm</div><div style="box-shadow:var(--bs-shadow-md)">Sombra/md</div><div style="box-shadow:var(--bs-shadow-lg)">Sombra/lg</div></div><p class="legenda">Sombra só em elemento que flutua, como toast e menu. Cartões se separam do fundo pela cor.</p></div>
+    </section>
+
+    <!-- Ícones -->
+    <section class="secao" id="icones" aria-labelledby="t-icones">
+      <header><h2 id="t-icones">Ícones</h2><p>44 ícones de traço 1,75 em grade de 24. A cor vem do texto ao redor. Clique para copiar o nome.</p></header>
+      <div class="palco"><div class="icones" id="lista-icones"></div></div>
+    </section>
+
+    <!-- Botão -->
+    <section class="secao" id="botao" aria-labelledby="t-botao">
+      <header><h2 id="t-botao">Botão</h2><p>4 estilos × 6 estados. Altura de 56, formato de pílula e rótulo em Figtree SemiBold 16. Use um único Primário por tela.</p></header>
+      <div class="palco"><div class="matriz" id="matriz-botoes"></div></div>
+      <div class="palco">
+        <h3>Experimente</h3>
+        <div class="linha">
+          <button class="bs-btn" data-carrega><i data-icon="pix"></i><span>Enviar Pix</span></button>
+          <button class="bs-btn bs-btn--secundario" data-carrega>Agendar</button>
+          <button class="bs-btn bs-btn--fantasma">Cancelar</button>
+          <button class="bs-btn bs-btn--destaque" data-carrega>Ativar cashback</button>
+          <button class="bs-btn" disabled>Indisponível</button>
+        </div>
+        <p class="demo-nota">Passe o mouse, aperte e navegue com <b>Tab</b>. Os três primeiros mostram o estado de carregando.</p>
+      </div>
+    </section>
+
+    <!-- Campo -->
+    <section class="secao" id="campo" aria-labelledby="t-campo">
+      <header><h2 id="t-campo">Campo</h2><p>Rótulo sempre visível acima do campo e ajuda abaixo. A borda tem 3:1 de contraste com o fundo. No erro, a mensagem diz o que fazer.</p></header>
+      <div class="palco"><div class="grade grade-3" id="matriz-campos"></div></div>
+      <div class="palco">
+        <h3>Experimente</h3>
+        <div class="grade grade-2">
+          <div class="bs-field" id="campo-cpf">
+            <label class="bs-field__label" for="cpf">CPF</label>
+            <div class="bs-field__box"><input class="bs-field__input" id="cpf" inputmode="numeric" autocomplete="off" placeholder="000.000.000-00" aria-describedby="cpf-ajuda"></div>
+            <span class="bs-field__ajuda" id="cpf-ajuda">Só os números. A gente coloca os pontos.</span>
+          </div>
+          <div class="bs-field">
+            <label class="bs-field__label" for="senha">Senha</label>
+            <div class="bs-field__box"><input class="bs-field__input" id="senha" type="password" value="bolso2026"><button class="bs-field__acao" type="button" aria-label="Mostrar senha" data-olho-senha><i data-icon="olho"></i></button></div>
+            <span class="bs-field__ajuda">O botão de olho mostra e esconde a senha.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selo e valor -->
+    <section class="secao" id="selo" aria-labelledby="t-selo">
+      <header><h2 id="t-selo">Selo e valor</h2><p>O selo nomeia um estado. O valor mostra dinheiro: entrada com sinal de mais, saída com sinal de menos. A cor nunca é o único sinal.</p></header>
+      <div class="palco">
+        <div class="linha">
+          <span class="bs-badge">Concluído</span><span class="bs-badge bs-badge--marca">Novo</span><span class="bs-badge bs-badge--sucesso">Pago</span><span class="bs-badge bs-badge--aviso">Vence hoje</span><span class="bs-badge bs-badge--erro">Recusado</span><span class="bs-badge bs-badge--info">Agendado</span>
+        </div>
+        <div class="linha">
+          <span class="bs-valor bs-valor--entrada">+ R$ 4.250,00</span><span class="bs-valor bs-valor--saida">− R$ 89,90</span><span class="bs-valor">R$ 12.480,35</span><span class="bs-valor bs-valor--oculto" aria-label="Valor oculto">R$ 0.000,00</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Aviso e toast -->
+    <section class="secao" id="aviso" aria-labelledby="t-aviso">
+      <header><h2 id="t-aviso">Aviso e toast</h2><p>O aviso fica na tela até a pessoa resolver. O toast confirma uma ação e some sozinho em 4 segundos.</p></header>
+      <div class="palco">
+        <div class="grade grade-2">
+          <div class="bs-alert" role="status"><i data-icon="sucesso"></i><div><b class="bs-alert__titulo">Pix agendado</b><span class="bs-alert__texto">Sai amanhã às 8h da sua conta.</span></div></div>
+          <div class="bs-alert bs-alert--aviso" role="status"><i data-icon="alerta"></i><div><b class="bs-alert__titulo">Limite diário quase no fim</b><span class="bs-alert__texto">Restam R$ 180,00 para hoje.</span></div></div>
+          <div class="bs-alert bs-alert--erro" role="alert"><i data-icon="wifi-off"></i><div><b class="bs-alert__titulo">Sem conexão</b><span class="bs-alert__texto">Nada foi enviado. Tente de novo quando voltar a internet.</span></div></div>
+          <div class="bs-alert bs-alert--info" role="status"><i data-icon="info"></i><div><b class="bs-alert__titulo">Novo: Pix por aproximação</b><span class="bs-alert__texto">Encoste o celular na maquininha para pagar.</span></div></div>
+        </div>
+        <div class="linha">
+          <button class="bs-btn bs-btn--secundario" data-toast="sucesso|Pix enviado para Ana Lima.">Toast de sucesso</button>
+          <button class="bs-btn bs-btn--secundario" data-toast="erro|Não deu certo. Nada foi cobrado.">Toast de erro</button>
+          <button class="bs-btn bs-btn--secundario" data-toast="copiar|Chave copiada.">Toast de informação</button>
+          <button class="bs-btn bs-btn--secundario" data-toast="carregando|Atualizando saldo…">Toast carregando</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chip e switch -->
+    <section class="secao" id="chip" aria-labelledby="t-chip">
+      <header><h2 id="t-chip">Chip e switch</h2><p>Chips filtram listas e podem ser combinados. O switch liga e desliga na hora, sem botão de salvar.</p></header>
+      <div class="palco">
+        <div class="linha linha--topo" style="gap:24px" id="matriz-chips"></div>
+        <div class="linha" role="group" aria-label="Filtro de exemplo">
+          <button class="bs-chip" aria-pressed="true" data-chip><i data-icon="check" data-size="16"></i>Todas</button>
+          <button class="bs-chip" aria-pressed="false" data-chip><i data-icon="check" data-size="16"></i>Entradas</button>
+          <button class="bs-chip" aria-pressed="false" data-chip><i data-icon="check" data-size="16"></i>Saídas</button>
+          <button class="bs-chip" aria-pressed="false" data-chip><i data-icon="check" data-size="16"></i>Pix</button>
+        </div>
+        <div class="linha"><button class="bs-switch" role="switch" aria-checked="true" aria-labelledby="sw1" data-switch></button><span id="sw1">Avisar quando cair dinheiro</span></div>
+      </div>
+    </section>
+
+    <!-- Atalho -->
+    <section class="secao" id="atalho" aria-labelledby="t-atalho">
+      <header><h2 id="t-atalho">Atalho</h2><p>As quatro ações mais usadas da Home. Círculo de 56 com o ícone e o nome embaixo.</p></header>
+      <div class="palco">
+        <div class="linha linha--topo" style="gap:24px" id="matriz-atalhos"></div>
+        <div class="linha">
+          <button class="bs-atalho"><span class="bs-atalho__circulo"><i data-icon="pix"></i></span>Pix</button>
+          <button class="bs-atalho"><span class="bs-atalho__circulo"><i data-icon="boleto"></i></span>Pagar</button>
+          <button class="bs-atalho"><span class="bs-atalho__circulo"><i data-icon="transferir"></i></span>Transferir</button>
+          <button class="bs-atalho"><span class="bs-atalho__circulo"><i data-icon="qrcode"></i></span>Cobrar</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Listas -->
+    <section class="secao" id="listas" aria-labelledby="t-listas">
+      <header><h2 id="t-listas">Itens de lista</h2><p>Transação mostra quem, quando e quanto. Item de configuração leva a outra tela. Enquanto carrega, o lugar fica reservado.</p></header>
+      <div class="palco palco--app">
+        <div class="grade grade-2">
+          <div class="bs-lista">
+            <button class="bs-item"><span class="bs-item__icone"><i data-icon="entrada"></i></span><span class="bs-item__texto"><span class="bs-item__titulo">Pix recebido</span><span class="bs-item__detalhe">Carlos Mendes · 14:32</span></span><span class="bs-valor bs-valor--entrada">+ R$ 250,00</span></button>
+            <button class="bs-item"><span class="bs-item__icone bs-item__icone--saida"><i data-icon="mercado"></i></span><span class="bs-item__texto"><span class="bs-item__titulo">Mercado Bom Preço</span><span class="bs-item__detalhe">Cartão de débito · 11:05</span></span><span class="bs-valor bs-valor--saida">− R$ 89,90</span></button>
+            <div class="bs-item" aria-busy="true" aria-label="Carregando transação"><span class="bs-skel" style="width:44px;height:44px;border-radius:50%"></span><span class="bs-item__texto" style="gap:8px"><span class="bs-skel" style="width:60%;height:16px"></span><span class="bs-skel" style="width:40%;height:12px"></span></span><span class="bs-skel" style="width:72px;height:16px"></span></div>
+          </div>
+          <div class="bs-lista bs-lista--agrupada">
+            <button class="bs-item"><i class="bs-item__icone bs-item__icone--lista" data-icon="cadeado"></i><span class="bs-item__texto"><span class="bs-item__titulo">Segurança</span><span class="bs-item__detalhe">Senha, biometria e aparelhos</span></span><i class="bs-item__seta" data-icon="chevron-direita" data-size="20"></i></button>
+            <button class="bs-item"><i class="bs-item__icone bs-item__icone--lista" data-icon="sino"></i><span class="bs-item__texto"><span class="bs-item__titulo">Notificações</span><span class="bs-item__detalhe">Pix, fatura e rendimento</span></span><i class="bs-item__seta" data-icon="chevron-direita" data-size="20"></i></button>
+            <button class="bs-item" disabled><i class="bs-item__icone bs-item__icone--lista" data-icon="cofre"></i><span class="bs-item__texto"><span class="bs-item__titulo">Investimentos</span><span class="bs-item__detalhe">Em breve</span></span><i class="bs-item__seta" data-icon="chevron-direita" data-size="20"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Saldo -->
+    <section class="secao" id="saldo" aria-labelledby="t-saldo">
+      <header><h2 id="t-saldo">Card de saldo</h2><p>O olho esconde o saldo em lugar público. Estados: visível, oculto, carregando e erro.</p></header>
+      <div class="palco">
+        <div class="grade grade-2" id="saldos"></div>
+      </div>
+    </section>
+
+    <!-- Cartão -->
+    <section class="secao" id="cartao" aria-labelledby="t-cartao">
+      <header><h2 id="t-cartao">Cartão</h2><p>Físico em folha, virtual em broto. Bloqueado fica apagado e com cadeado, e volta com um toque.</p></header>
+      <div class="palco">
+        <div class="linha linha--topo" id="cartoes"></div>
+        <div class="linha"><button class="bs-switch" role="switch" aria-checked="false" aria-labelledby="sw-bloq" data-bloqueio></button><span id="sw-bloq">Bloquear cartão físico</span></div>
+      </div>
+    </section>
+
+    <!-- Navegação -->
+    <section class="secao" id="navegacao" aria-labelledby="t-nav">
+      <header><h2 id="t-nav">Navegação</h2><p>Barra de status, cabeçalho e barra de abas. A aba atual tem fundo, cor e peso de texto diferentes, não só cor.</p></header>
+      <div class="palco palco--app">
+        <div class="mini">
+          <div class="bs-statusbar"><span>9:41</span><span class="bs-statusbar__ind"><i style="width:17px"></i><i style="width:15px"></i><i style="width:25px;height:12px"></i></span></div>
+          <div class="bs-header"><div class="bs-header__saudacao"><span class="bs-avatar">AL</span><span><span class="t-corpo-s" style="display:block;color:var(--bs-color-text-secondary)">Bom dia,</span><span class="t-h3">Ana</span></span></div><div class="bs-header__acoes"><button class="bs-icon-btn" aria-label="Ajuda"><i data-icon="ajuda"></i></button><button class="bs-icon-btn" aria-label="Notificações"><i data-icon="sino"></i></button></div></div>
+          <div class="bs-header bs-header--voltar"><button class="bs-icon-btn bs-icon-btn--transparente" aria-label="Voltar"><i data-icon="seta-esquerda"></i></button><span class="bs-header__titulo">Revisar Pix</span><button class="bs-icon-btn bs-icon-btn--transparente" aria-label="Ajuda"><i data-icon="ajuda"></i></button></div>
+          <div style="height:24px"></div>
+          <nav class="bs-tabbar" aria-label="Exemplo de barra de abas" id="tabbar-demo"></nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teclado -->
+    <section class="secao" id="teclado" aria-labelledby="t-teclado">
+      <header><h2 id="t-teclado">Teclado numérico</h2><p>Teclas de 52 px para digitar valor sem abrir o teclado do sistema. Também aceita o teclado físico.</p></header>
+      <div class="palco palco--app">
+        <div class="mini">
+          <div class="visor" id="visor" aria-live="polite">R$ 0,00</div>
+          <div class="bs-teclado" id="teclado-demo"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Acessibilidade -->
+    <section class="secao" id="acessibilidade" aria-labelledby="t-a11y">
+      <header><h2 id="t-a11y">Acessibilidade</h2><p>Regras que valem em toda tela, com o critério do WCAG 2.2 que cada uma atende.</p></header>
+      <div class="regras">
+        <div class="regra"><i data-icon="olho" data-size="32"></i><div><b>Contraste de texto</b><span>Mínimo de 4,5:1. Tinta sobre orvalho chega a 14,9:1, casca sobre branco a 6,2:1.</span><small>WCAG 2.2 · 1.4.3 (AA)</small></div></div>
+        <div class="regra"><i data-icon="escudo" data-size="32"></i><div><b>Bordas e foco</b><span>Borda de campo em pedra (3,7:1) e anel de foco de 2 px com folga de 2 px, em goiaba no claro e broto no escuro.</span><small>WCAG 2.2 · 1.4.11 e 2.4.7</small></div></div>
+        <div class="regra"><i data-icon="saida" data-size="32"></i><div><b>Cor nunca sozinha</b><span>Saída tem sinal de menos e ícone, além da goiaba. Erro tem ícone e texto.</span><small>WCAG 2.2 · 1.4.1</small></div></div>
+        <div class="regra"><i data-icon="celular" data-size="32"></i><div><b>Área de toque</b><span>No mínimo 44 × 44 em tudo que se toca. Botão principal tem 56 de altura.</span><small>WCAG 2.2 · 2.5.8 (24 px exigidos)</small></div></div>
+        <div class="regra"><i data-icon="grafico" data-size="32"></i><div><b>Movimento opcional</b><span>Com "reduzir movimento" ligado no sistema, as animações param e o carregamento pulsa em vez de girar.</span><small>WCAG 2.2 · 2.3.3</small></div></div>
+        <div class="regra"><i data-icon="filtro" data-size="32"></i><div><b>Grade e escala</b><span>Espaço em múltiplos de 8, raio em múltiplos de 4, tamanhos de texto fechados e entrelinha múltipla de 4.</span><small>Grade de 8 pt</small></div></div>
+      </div>
+    </section>
+
+    <!-- Tokens -->
+    <section class="secao" id="tokens" aria-labelledby="t-tokens">
+      <header><h2 id="t-tokens">Tokens</h2><p>Três camadas: primitiva (<code>--bs-marca-folha</code>), semântica (<code>--bs-color-bg-brand</code>) e componente. O arquivo <code>assets/css/tokens.css</code> foi gerado das Variables do Figma.</p></header>
+      <div class="palco">
+<pre style="margin:0;overflow:auto;font:500 13px/20px ui-monospace,Consolas,monospace;color:var(--bs-color-text-secondary)">.bs-btn {
+  min-height: 56px;
+  padding: var(--bs-spacing-16) var(--bs-spacing-24);
+  border-radius: var(--bs-radius-full);
+  background: var(--bs-color-bg-brand);      /* folha no claro, broto no escuro */
+  color: var(--bs-color-text-on-brand);
+}
+.bs-btn:focus-visible { box-shadow: var(--bs-focus-ring); }</pre>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer class="rodape">
+  <span>Bolso é um banco fictício, criado para estudo de portfólio. Nenhum dado aqui é real.</span>
+  <span>Figma → Variables → CSS · HTML, CSS e JavaScript sem framework</span>
+</footer>
+
+<div class="toast-global" id="toasts" aria-live="polite"></div>
+
+<script src="assets/js/icons.js"></script>
+<script src="assets/js/comum.js"></script>
+<script src="assets/js/ds.js"></script>
+</body>
+</html>
