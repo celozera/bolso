@@ -21,7 +21,7 @@
     .ficha div { display: grid; gap: 2px; }
     .ficha span { font: 700 12px/20px var(--bs-font-text); letter-spacing: .08em; text-transform: uppercase; opacity: .7; }
     .ficha b { font: 600 16px/24px var(--bs-font-text); }
-    .etapas { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; counter-reset: e; }
+    .etapas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; counter-reset: e; }
     .etapa { padding: 24px; border-radius: 24px; background: var(--bs-color-bg-surface); display: grid; gap: 8px; align-content: start; counter-increment: e; }
     .etapa::before { content: counter(e); display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--bs-color-bg-brand-subtle); color: var(--bs-color-text-brand); font: 800 18px/1 var(--bs-font-display); }
     .etapa b { font: 600 18px/24px var(--bs-font-display); }
@@ -58,7 +58,6 @@
     </div>
     <div class="ficha">
       <div><span>Papel</span><b>Marca, UI, design system e front-end</b></div>
-      <div><span>Ferramentas</span><b>Figma (Variables, componentes, auto layout) · HTML, CSS e JavaScript</b></div>
       <div><span>Entregas</span><b>15 cores, 17 estilos de texto, 44 ícones, 18 componentes, 12 telas, protótipo em código</b></div>
       <div><span>Tipo</span><b>Projeto conceitual de portfólio</b></div>
     </div>
@@ -80,7 +79,6 @@
       <div class="etapa"><b>Tokens</b><span>Variables no Figma em três camadas: primitiva, semântica e componente, com tema claro e escuro.</span></div>
       <div class="etapa"><b>Componentes</b><span>18 componentes com todos os estados, de botão a teclado numérico.</span></div>
       <div class="etapa"><b>Telas</b><span>12 telas do onboarding ao comprovante, com casos de erro, vazio e carregando.</span></div>
-      <div class="etapa"><b>Código</b><span>Tokens exportados para CSS e protótipo navegável em HTML, CSS e JavaScript.</span></div>
     </div>
   </section>
 
