@@ -38,7 +38,7 @@
   T['boas-vindas'] = () => `${status()}
     <div class="tela__rolagem"><div class="tela__corpo" style="padding-top:16px">
       <span class="bs-logo" style="margin:8px 0 0">bolso</span>
-      <div class="ilustra" aria-hidden="true">${icon('salario', 120)}<span class="moeda"></span></div>
+      <div class="ilustra" aria-hidden="true">${icon('salario', 120)}</div>
       <div class="pontos" aria-hidden="true"><i class="is-on"></i><i></i></div>
       <h1 class="titulo-grande" tabindex="-1">Seu dinheiro, sem letra miúda.</h1>
       <p class="texto-apoio">Conta grátis, rende 100% do CDI desde o primeiro dia e mostra cada tarifa antes de você confirmar.</p>
